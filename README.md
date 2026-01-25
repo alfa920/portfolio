@@ -43,25 +43,30 @@ Sou desenvolvedor web e mobile, com experiência prática em **front-end, back-e
 - **Descrição:** Um site responsivo para compartilhar receitas, com filtros e cadastro de usuários  
 - **Link do Projeto:** [Acessar](https://alfa920.github.io/portfolio/#projeto1)  
 - **Tecnologias:** HTML5, CSS3, Bootstrap 4, JS ES6/ES7, jQuery, PHP7, MySQL  
-- **Preview:** ![Site de Receitas](https://alfa920.github.io/portfolio/imagem-projeto1.png)
+- **Preview:**  
+![Site de Receitas](https://raw.githubusercontent.com/alfa920/portfolio/main/images/projeto1.png)
 
 ### 2️⃣ Sistema de Gestão
 - **Descrição:** Sistema completo de gestão de tarefas, com dashboard, autenticação e CRUD completo  
 - **Link do Projeto:** [Acessar](https://alfa920.github.io/portfolio/#projeto2)  
 - **Tecnologias:** PHP7, MySQL, MVC, Bootstrap, JS, API, PDO  
-- **Preview:** ![Sistema de Gestão](https://alfa920.github.io/portfolio/imagem-projeto2.png)
+- **Preview:**  
+![Sistema de Gestão](https://raw.githubusercontent.com/alfa920/portfolio/main/images/projeto2.png)
 
 ### 3️⃣ Aplicação Mobile
 - **Descrição:** Aplicação mobile conectada a aplicação web, com navegação e integração de dados  
 - **Link do Projeto:** [Acessar](https://alfa920.github.io/portfolio/#projeto3)  
 - **Tecnologias:** IONIC, Angular, HTML5, CSS3, JS, API REST  
-- **Preview:** ![Projeto Mobile](https://alfa920.github.io/portfolio/imagem-projeto3.png)
+- **Preview:**  
+![Projeto Mobile](https://raw.githubusercontent.com/alfa920/portfolio/main/images/projeto3.png)
+
+> ⚠️ **Observação:** As imagens devem estar na pasta `images` dentro do seu repositório (`portfolio/images/`).
 
 ---
 
 ## 📫 Contato
 
-- **Email:** mamadoualfajarlo5988@gmail.com  
+- **Email:** alfadjalo920@gmail.com  
 - **LinkedIn:** [Meu LinkedIn](https://linkedin.com/in/meu-perfil)  
 - **GitHub:** [github.com/alfa920](https://github.com/alfa920)
 
@@ -71,7 +76,7 @@ Sou desenvolvedor web e mobile, com experiência prática em **front-end, back-e
 
 Se você quer **colaborar, aprender junto ou discutir algum projeto**, sinta-se à vontade para me contatar!  
 
-💬 **Email:** mamadoualfajarlo5988@gmail.com  
+💬 **Email:** alfadjalo920@gmail.com  
 🔗 **LinkedIn:** [Meu LinkedIn](https://linkedin.com/in/meu-perfil)  
 🐙 **GitHub:** [github.com/alfa920](https://github.com/alfa920)  
 
@@ -80,4 +85,4 @@ Se você quer **colaborar, aprender junto ou discutir algum projeto**, sinta-se 
 ---
 
 > "Aprender, criar e compartilhar — essa é a minha missão como desenvolvedor."
-"Adiciona README premium"
+Atualiza README premium com imagens e e-mail correto
