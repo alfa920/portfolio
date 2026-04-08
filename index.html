@@ -1,56 +1,255 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Alfa - Desenvolvedor Web</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Alfa Djalo | Portfólio Profissional</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-bg: #0f172a; /* Azul muito escuro e moderno */
+            --secondary-bg: #1e293b;
+            --accent-color: #38bdf8; /* Azul claro para destacar */
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background-color: #f1f5f9; color: #334155; }
+        
+        /* Navbar */
+        .navbar { background-color: var(--primary-bg) !important; padding: 15px 0; }
+        .navbar-brand { font-weight: 800; color: var(--accent-color) !important; font-size: 1.5rem; }
+        .nav-link { font-weight: 500; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px; }
+
+        /* Hero Section (Apresentação Principal) */
+        .hero { background: linear-gradient(135deg, var(--primary-bg) 0%, #1e1b4b 100%); color: var(--text-light); padding: 120px 0 80px; }
+        .hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 10px; }
+        .hero h2 { font-size: 1.5rem; color: var(--accent-color); font-weight: 400; margin-bottom: 30px; }
+        .hero p { font-size: 1.1rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 30px; line-height: 1.6; }
+        
+        /* Títulos das Secções */
+        .section-title { text-align: center; font-weight: 800; color: var(--primary-bg); margin-bottom: 50px; position: relative; padding-bottom: 15px; text-transform: uppercase; }
+        .section-title::after { content: ''; width: 80px; height: 4px; background-color: var(--accent-color); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); border-radius: 2px; }
+
+        /* Cartões de Competências */
+        .skill-card { background: white; border-radius: 12px; padding: 30px; height: 100%; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border-top: 4px solid var(--accent-color); transition: transform 0.3s ease; }
+        .skill-card:hover { transform: translateY(-5px); }
+        .skill-card h4 { font-weight: 700; color: var(--primary-bg); margin-bottom: 25px; display: flex; align-items: center; gap: 10px; }
+        
+        /* Tags de Habilidades */
+        .badge-skill { background-color: #e2e8f0; color: #334155; font-size: 0.95rem; padding: 8px 16px; margin: 5px; border-radius: 20px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s; }
+        .badge-skill:hover { background-color: var(--accent-color); color: white; }
+
+        /* Projetos e Experiência */
+        .timeline-box { background: white; padding: 25px; border-radius: 10px; border-left: 5px solid var(--accent-color); margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .timeline-box h5 { font-weight: 700; color: var(--primary-bg); margin-bottom: 5px; }
+        .timeline-box h6 { color: var(--accent-color); font-weight: 600; font-size: 0.9rem; margin-bottom: 15px; }
+        
+        /* Contactos */
+        .contact-section { background-color: var(--primary-bg); color: white; padding: 80px 0; }
+        .contact-link { color: white; text-decoration: none; font-size: 1.1rem; display: flex; align-items: center; gap: 15px; margin-bottom: 20px; transition: 0.3s; }
+        .contact-link:hover { color: var(--accent-color); }
+        .contact-icon { width: 45px; height: 45px; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 1.2rem; }
+
+        section { padding: 80px 0; }
+    </style>
 </head>
-<body>
-    <header>
-        <h1>Alfa Djalo – Desenvolvedor Web</h1>
-        <nav>
-            <a href="#projetos">Projetos</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#contato">Contato</a>
-        </nav>
+<body data-bs-spy="scroll" data-bs-target="#mainNav">
+
+    <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">&lt;Alfa Djalo /&gt;</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#stack">Tecnologias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contactos">Contactos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center" id="sobre">
+        <div class="container">
+            <h1>ALFA DJALO</h1>
+            <h2>Desenvolvedor Full Stack & Técnico de TI</h2>
+            <p>
+                Sou um profissional de tecnologia apaixonado por resolver problemas. O meu foco atual é o Desenvolvimento Web Full Stack, criando desde interfaces modernas até bases de dados seguras. Tenho também uma forte bagagem em Sistemas Informáticos, Redes e Suporte. 
+            </p>
+            <p class="fw-bold text-white mb-4">
+                🚀 À procura da minha primeira oportunidade como Estagiário ou Desenvolvedor Júnior.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#contactos" class="btn btn-info btn-lg fw-bold px-4 text-white" style="background-color: var(--accent-color); border: none;">Fale Comigo</a>
+                <a href="#stack" class="btn btn-outline-light btn-lg fw-bold px-4">Ver Habilidades</a>
+            </div>
+        </div>
     </header>
 
-    <section id="sobre">
-        <h2>Sobre mim</h2>
-        <p>Estudante de desenvolvimento web | HTML, CSS, JS, PHP, MySQL | Criando projetos Full Stack e Mobile.</p>
+    <section id="stack" class="container">
+        <h3 class="section-title">A Minha Stack de Tecnologias</h3>
+        <p class="text-center text-muted mb-5">Estudo constante para dominar as melhores ferramentas do mercado, desde o código até à infraestrutura.</p>
+        
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card">
+                    <h4><i class="fa-solid fa-laptop-code" style="color: var(--accent-color);"></i> Front-End</h4>
+                    <p class="text-muted small mb-4">Criação de interfaces visuais interativas e responsivas.</p>
+                    <div>
+                        <span class="badge-skill"><i class="fa-brands fa-html5 text-danger"></i> HTML5</span>
+                        <span class="badge-skill"><i class="fa-brands fa-css3-alt text-primary"></i> CSS3</span>
+                        <span class="badge-skill"><i class="fa-brands fa-js text-warning"></i> JS (ES6+)</span>
+                        <span class="badge-skill"><i class="fa-brands fa-bootstrap text-purple"></i> Bootstrap</span>
+                        <span class="badge-skill"><i class="fa-brands fa-ionic text-info"></i> Ionic</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="skill-card">
+                    <h4><i class="fa-solid fa-server" style="color: var(--accent-color);"></i> Back-End & Dev Tools</h4>
+                    <p class="text-muted small mb-4">Lógica de servidor, bases de dados e controlo de versões.</p>
+                    <div>
+                        <span class="badge-skill"><i class="fa-brands fa-php" style="color: #777bb4;"></i> PHP</span>
+                        <span class="badge-skill"><i class="fa-solid fa-database text-secondary"></i> MySQL</span>
+                        <span class="badge-skill"><i class="fa-brands fa-git-alt" style="color: #f34f29;"></i> Git / GitHub</span>
+                        <span class="badge-skill"><i class="fa-brands fa-wordpress" style="color: #21759b;"></i> WordPress</span>
+                        <span class="badge-skill"><i class="fa-solid fa-gears text-dark"></i> REST APIs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12">
+                <div class="skill-card">
+                    <h4><i class="fa-solid fa-network-wired" style="color: var(--accent-color);"></i> Sistemas e Redes</h4>
+                    <p class="text-muted small mb-4">Suporte técnico, infraestrutura e administração de sistemas.</p>
+                    <div>
+                        <span class="badge-skill"><i class="fa-brands fa-linux text-dark"></i> Linux / Ubuntu</span>
+                        <span class="badge-skill"><i class="fa-brands fa-windows text-primary"></i> Windows Server</span>
+                        <span class="badge-skill"><i class="fa-solid fa-router text-success"></i> Redes TCP/IP</span>
+                        <span class="badge-skill"><i class="fa-solid fa-hard-drive text-secondary"></i> RAID & Hardware</span>
+                        <span class="badge-skill"><i class="fa-solid fa-box text-warning"></i> VirtualBox / VMware</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section id="projetos">
-        <h2>Projetos</h2>
+    <section id="projetos" style="background-color: white;">
+        <div class="container">
+            <h3 class="section-title">Formação e Projetos</h3>
+            
+            <div class="row mt-5">
+                <div class="col-md-6 mb-4">
+                    <h4 class="mb-4 fw-bold" style="color: var(--primary-bg);"><i class="fa-solid fa-graduation-cap me-2"></i> Formação</h4>
+                    
+                    <div class="timeline-box">
+                        <h5>Desenvolvedor Web Full Stack</h5>
+                        <h6> | Formação Contínua (Em Andamento)</h6>
+                        <p class="text-muted mb-0">Estudo aprofundado em HTML, CSS, JavaScript Moderno (ES6+), PHP, MySQL, WordPress e Git. Foco em construir projetos reais e sistemas funcionais.</p>
+                    </div>
 
-        <div class="projeto">
-            <h3>Landing Page</h3>
-            <img src="imagens/banner.jpg" alt="Banner do Projeto">
-            <p>Projeto front-end com HTML, CSS e JS. Página responsiva e interativa.</p>
-        </div>
+                    <div class="timeline-box">
+                        <h5>Sistemas Informáticos e Redes</h5>
+                        <h6>Master D (Lisboa) | Concluído (2024 - 2025)</h6>
+                        <p class="text-muted mb-0">Manutenção de Hardware, configuração de redes locais (LAN, Routers), administração de sistemas Windows/Linux e ambientes de virtualização.</p>
+                    </div>
+                </div>
 
-        <div class="projeto">
-            <h3>JavaScript</h3>
-            <img src="imagens/logo.png" alt="JavaScript">
-            <p>Projetos interativos usando JS, manipulação do DOM e eventos.</p>
-        </div>
+                <div class="col-md-6 mb-4">
+                    <h4 class="mb-4 fw-bold" style="color: var(--primary-bg);"><i class="fa-solid fa-folder-open me-2"></i> Prática Laboratorial</h4>
+                    
+                    <div class="timeline-box">
+                        <h5>Projetos de Código (GitHub)</h5>
+                        <h6>Front-end & Back-end</h6>
+                        <ul class="text-muted ps-3 mb-0">
+                            <li>Desenvolvimento de Landing Pages responsivas.</li>
+                            <li>Sistemas de Autenticação e Registos (CRUD) com PHP e MySQL.</li>
+                            <li>Gestão de versões de código utilizando Git e GitHub.</li>
+                            <li>Criação de projetos práticos e dinâmicos com JavaScript Moderno.</li>
+                        </ul>
+                    </div>
 
-        <div class="projeto">
-            <h3>CRUD PHP/MySQL</h3>
-            <img src="imagens/php-icon.jpg" alt="PHP">
-            <p>Projeto back-end com PHP e MySQL, criando, editando e deletando dados.</p>
+                    <div class="timeline-box">
+                        <h5>Projetos de Infraestrutura</h5>
+                        <h6>Redes & Suporte</h6>
+                        <ul class="text-muted ps-3 mb-0">
+                            <li>Montagem e diagnóstico de componentes de Hardware.</li>
+                            <li>Cravagem de cabos UTP e configuração de Routers.</li>
+                            <li>Acesso remoto e suporte técnico utilizando TeamViewer.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section id="contato">
-        <h2>Contato</h2>
-        <p>Email: <a href="mailto:alfadjalo920@gmail.com">alfadjalo920@gmail.com</a></p>
-        <p>Telefone: +351 928 415 404 / 920 170 827</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/djalo-alfa-a06442388" target="_blank">Clique aqui</a></p>
-        <p>GitHub: <a href="https://github.com/alfa920" target="_blank">Clique aqui</a></p>
+    <section id="contactos" class="contact-section">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold mb-3">Pronto para iniciar um estágio?</h2>
+                    <p class="lead" style="color: #cbd5e1;">Estou extremamente motivado, aprendo rápido e estou pronto para agregar valor à sua empresa enquanto aplico na prática o que estudo diariamente. Vamos conversar!</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4">
+                    <a href="https://www.linkedin.com/in/alfa-djalo-a06442388" target="_blank" class="contact-link">
+                        <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                        <div>
+                            <span class="d-block fw-bold">LinkedIn</span>
+                            <span style="font-size: 0.9rem; color: #cbd5e1;">Conectar na rede profissional</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <a href="https://github.com/alfa920" target="_blank" class="contact-link">
+                        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                        <div>
+                            <span class="d-block fw-bold">GitHub</span>
+                            <span style="font-size: 0.9rem; color: #cbd5e1;">Ver os meus códigos e projetos</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <a href="https://wa.me/351928415404" target="_blank" class="contact-link">
+                        <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <span class="d-block fw-bold">WhatsApp</span>
+                            <span style="font-size: 0.9rem; color: #cbd5e1;">+351 928 415 404</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <a href="mailto:alfadjalo920@gmail.com" class="contact-link">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span class="d-block fw-bold">E-mail</span>
+                            <span style="font-size: 0.9rem; color: #cbd5e1;">alfadjalo920@gmail.com</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <script src="script.js"></script>
+    <footer class="text-center py-4" style="background-color: #020617; color: #64748b; font-size: 0.9rem;">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Alfa Djalo. Desenvolvido com dedicação, HTML, CSS, JS e Bootstrap.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
